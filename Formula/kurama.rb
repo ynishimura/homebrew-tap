@@ -1,25 +1,25 @@
 class Kurama < Formula
   desc "Credentials and APIs for coding agents: AWS roles with MFA, OAuth and API keys, OpenAPI, data, databases"
   homepage "https://github.com/ynishimura/kurama"
-  version "0.4.1"
+  version "0.5.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ynishimura/kurama/releases/download/v0.4.1/kurama-aarch64-apple-darwin.tar.xz"
-      sha256 "cc1726b904cdaa7f988e2489356cf21ebf63b0f4bbc4bd538ec31598ef38b960"
+      url "https://github.com/ynishimura/kurama/releases/download/v0.5.1/kurama-aarch64-apple-darwin.tar.xz"
+      sha256 "729750100bc5a4402dde74467b4e2bd6b2696eb13e22c7f74adb557456dd996c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ynishimura/kurama/releases/download/v0.4.1/kurama-x86_64-apple-darwin.tar.xz"
-      sha256 "461d862c82aa4d9a79c9ab4a521fe8c3011baeb741105dde59a36488878cbeb8"
+      url "https://github.com/ynishimura/kurama/releases/download/v0.5.1/kurama-x86_64-apple-darwin.tar.xz"
+      sha256 "087fae66750821a288f342dd0af25f10e8e3b9e844494f57ccdf78369ec70647"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ynishimura/kurama/releases/download/v0.4.1/kurama-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "82ee58dc15fd38594c2116a0d700ed50548ade3b24508c157940bc9425375d1b"
+      url "https://github.com/ynishimura/kurama/releases/download/v0.5.1/kurama-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "933564f8084dd67c516a4d741a6a6dcf43d4ff98a76d63072979a36fbf3ad3db"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ynishimura/kurama/releases/download/v0.4.1/kurama-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "51a0c8c3b43cf0b6bf19d47da93ecaa1187e6ffd7002abeaf00878c94b656886"
+      url "https://github.com/ynishimura/kurama/releases/download/v0.5.1/kurama-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1003c4e0d263959a468580d37c5108ecd6a4dfd6bec81f2ea87d43f1e7bfdb97"
     end
   end
   license "MIT"
